@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "27.11.2026 19:20 МСК",
+  "updated_at": "28.11.2026 18:13 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,74 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-7bf88d54",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Рассказы Гнома-Астронома",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/rasskazy-gnoma-astronoma",
-      "events": [
-        {
-          "title": "Рассказы Гнома-Астронома",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-537f4717",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Ivan Zolo, Великие Луки",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/ivan-zolo-velikie-luki-2026",
-      "events": [
-        {
-          "title": "Ivan Zolo, Великие Луки",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-985da808",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Спектакль «Где-то на белом свете. Первая серия»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/gde-to-na-belom-svete-pervaia-seriia-2026",
-      "events": [
-        {
-          "title": "Спектакль «Где-то на белом свете. Первая серия»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-23b8dc2d",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Спектакль «Любовнички-2»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/spektakl-lyubovnichki-2-2026",
-      "events": [
-        {
-          "title": "Спектакль «Любовнички-2»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-74d90887",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -675,19 +607,70 @@
       ]
     },
     {
-      "id": "ev-su-479d53fa",
+      "id": "ev-ag-b3a0c30f",
       "category": "events",
-      "subcategory": "Стендап",
-      "name": "Сольный стендап Сольный стендап Илгар Шарифов: стендап Псков, Россия 27 нояб 20:00 пт Blgkv Bar Билеты от 69 ₽",
-      "description": "Стендап-выступление в Пскове.",
-      "address": "Псков",
+      "subcategory": "Афиша Пскова",
+      "name": "Что важнее: Солнце или Луна?",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
       "rating": "",
-      "price": "По билетам",
-      "url": "https://gostandup.ru/pskov/events/ilgar_sharifov_stendap",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/cto-vaznee-solnce-ili-luna",
       "events": [
         {
-          "title": "Сольный стендап Сольный стендап Илгар Шарифов: стендап Псков, Россия 27 нояб 20:00 пт Blgkv Bar Билеты от 69 ₽",
-          "info": "Стендап-шоу в Пскове"
+          "title": "Что важнее: Солнце или Луна?",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-40b371bf",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Спектакль «Небесный тапер»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/spektakl-nebesnyj-taper-2026",
+      "events": [
+        {
+          "title": "Спектакль «Небесный тапер»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-217e010f",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Akmal’",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/akmal-2026",
+      "events": [
+        {
+          "title": "Akmal’",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-26f4d83f",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Дом в космосе",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/dom-v-kosmose",
+      "events": [
+        {
+          "title": "Дом в космосе",
+          "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
     },
@@ -777,23 +760,6 @@
       ]
     },
     {
-      "id": "ev-mk-6abdd538",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Интерактивные экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
-      "events": [
-        {
-          "title": "Интерактивные экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
       "id": "ev-mk-6a009076",
       "category": "events",
       "subcategory": "Мастер-класс",
@@ -806,6 +772,23 @@
       "events": [
         {
           "title": "Экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-6abdd538",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Интерактивные экскурсии",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
+      "events": [
+        {
+          "title": "Интерактивные экскурсии",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
