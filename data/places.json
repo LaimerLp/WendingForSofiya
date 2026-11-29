@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "28.11.2026 18:13 МСК",
+  "updated_at": "29.11.2026 18:16 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,57 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-74d90887",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Валерий Сёмин, Великие Луки",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/valerij-syomin-velikie-luki-2026",
-      "events": [
-        {
-          "title": "Валерий Сёмин, Великие Луки",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-ab368dce",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Ivan Zolo",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/ivan-zolo-2026",
-      "events": [
-        {
-          "title": "Ivan Zolo",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-d40321ee",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "ПоПойКа",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/popoika",
-      "events": [
-        {
-          "title": "ПоПойКа",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-67dc99bc",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -675,6 +624,57 @@
       ]
     },
     {
+      "id": "ev-ag-ecd48ea7",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Загадки космоса",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/zagadki-kosmosa",
+      "events": [
+        {
+          "title": "Загадки космоса",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-226e9e30",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Гость из космоса",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/gost-iz-kosmosa",
+      "events": [
+        {
+          "title": "Гость из космоса",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-eabf6a38",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Путешествие ребят на Луну",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/putesestvie-rebiat-na-lunu",
+      "events": [
+        {
+          "title": "Путешествие ребят на Луну",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-su-b14d4e70",
       "category": "events",
       "subcategory": "Стендап",
@@ -760,23 +760,6 @@
       ]
     },
     {
-      "id": "ev-mk-6a009076",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/ekskursii/?interval=future",
-      "events": [
-        {
-          "title": "Экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
       "id": "ev-mk-6abdd538",
       "category": "events",
       "subcategory": "Мастер-класс",
@@ -794,18 +777,35 @@
       ]
     },
     {
-      "id": "ev-mk-9dd0f217",
+      "id": "ev-mk-6a009076",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Выставки",
+      "name": "Экскурсии",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
+      "url": "https://ticpskov.ru/events/ekskursii/?interval=future",
       "events": [
         {
-          "title": "Выставки",
+          "title": "Экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-8227992f",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Спектакли",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
+      "events": [
+        {
+          "title": "Спектакли",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
