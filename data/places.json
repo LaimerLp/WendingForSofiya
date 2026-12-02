@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "30.11.2026 21:40 МСК",
+  "updated_at": "02.12.2026 04:35 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,57 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-b3a0c30f",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Что важнее: Солнце или Луна?",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/cto-vaznee-solnce-ili-luna",
-      "events": [
-        {
-          "title": "Что важнее: Солнце или Луна?",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-40b371bf",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Спектакль «Небесный тапер»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/spektakl-nebesnyj-taper-2026",
-      "events": [
-        {
-          "title": "Спектакль «Небесный тапер»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-217e010f",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Akmal’",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/akmal-2026",
-      "events": [
-        {
-          "title": "Akmal’",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-26f4d83f",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -675,6 +624,57 @@
       ]
     },
     {
+      "id": "ev-ag-e33dc836",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Как гномик Солнышко искал",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/kak-gnomik-solnysko-iskal",
+      "events": [
+        {
+          "title": "Как гномик Солнышко искал",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-af52c3da",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Солнце и его семья",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/solnce-i-ego-semia",
+      "events": [
+        {
+          "title": "Солнце и его семья",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-b29c0a8e",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Необыкновенные небесные явления",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/neobyknovennye-nebesnye-iavleniia",
+      "events": [
+        {
+          "title": "Необыкновенные небесные явления",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-su-b14d4e70",
       "category": "events",
       "subcategory": "Стендап",
@@ -777,23 +777,6 @@
       ]
     },
     {
-      "id": "ev-mk-6a009076",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/ekskursii/?interval=future",
-      "events": [
-        {
-          "title": "Экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
       "id": "ev-mk-6abdd538",
       "category": "events",
       "subcategory": "Мастер-класс",
@@ -811,18 +794,35 @@
       ]
     },
     {
-      "id": "ev-mk-9dd0f217",
+      "id": "ev-mk-6a009076",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Выставки",
+      "name": "Экскурсии",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
+      "url": "https://ticpskov.ru/events/ekskursii/?interval=future",
       "events": [
         {
-          "title": "Выставки",
+          "title": "Экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-8227992f",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Спектакли",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
+      "events": [
+        {
+          "title": "Спектакли",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
