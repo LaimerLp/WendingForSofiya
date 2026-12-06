@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "05.12.2026 18:20 МСК",
+  "updated_at": "06.12.2026 18:23 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,18 +505,18 @@
       ]
     },
     {
-      "id": "ev-ag-9d9ff16d",
+      "id": "ev-ag-cce20207",
       "category": "events",
       "subcategory": "Афиша Пскова",
-      "name": "Dругой Ветер & Последний Пионер",
+      "name": "Моноспектакль «Любофф»",
       "description": "Актуальное мероприятие из городской афиши Пскова.",
       "address": "Псков (площадка указана на странице события)",
       "rating": "",
       "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/drugoi-veter-poslednii-pioner-2026",
+      "url": "https://pskov.afishagoroda.ru/events/monospektakl-lyuboff-2026",
       "events": [
         {
-          "title": "Dругой Ветер & Последний Пионер",
+          "title": "Моноспектакль «Любофф»",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
@@ -671,23 +671,6 @@
         {
           "title": "Потомучто",
           "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-su-4773db52",
-      "category": "events",
-      "subcategory": "Стендап",
-      "name": "Сольный стендап Сольный стендап Виталий Веснер: стендап-концерт Псков, Россия 5 дек 20:00 сб Blgkv Bar Билеты от 600 ₽",
-      "description": "Стендап-выступление в Пскове.",
-      "address": "Псков",
-      "rating": "",
-      "price": "По билетам",
-      "url": "https://gostandup.ru/pskov/events/vitaliy_vesner_stendap/id127351",
-      "events": [
-        {
-          "title": "Сольный стендап Сольный стендап Виталий Веснер: стендап-концерт Псков, Россия 5 дек 20:00 сб Blgkv Bar Билеты от 600 ₽",
-          "info": "Стендап-шоу в Пскове"
         }
       ]
     },
