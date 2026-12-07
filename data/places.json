@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "06.12.2026 18:23 МСК",
+  "updated_at": "07.12.2026 21:44 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,23 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-cce20207",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Моноспектакль «Любофф»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/monospektakl-lyuboff-2026",
-      "events": [
-        {
-          "title": "Моноспектакль «Любофф»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-903abb98",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -670,6 +653,23 @@
       "events": [
         {
           "title": "Потомучто",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-e7652f50",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Дашины сказки о небе",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/dasiny-skazki-o-nebe",
+      "events": [
+        {
+          "title": "Дашины сказки о небе",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
