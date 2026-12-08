@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "07.12.2026 21:44 МСК",
+  "updated_at": "08.12.2026 20:51 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,40 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-903abb98",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Мифический зодиак",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/mificeskii-zodiak",
-      "events": [
-        {
-          "title": "Мифический зодиак",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-1940d142",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Валерий Пономаренко и Игорь Христенко",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/valerij-ponomarenko-i-igor-hristenko-2026",
-      "events": [
-        {
-          "title": "Валерий Пономаренко и Игорь Христенко",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-e33dc836",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -675,6 +641,40 @@
       ]
     },
     {
+      "id": "ev-ag-cca5ccb8",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Маленький принц",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/malenkii-princ-1",
+      "events": [
+        {
+          "title": "Маленький принц",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-2e89de53",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Ансамбль «Пташица» в Родине",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/ansambl-ptashica-rodina-2026",
+      "events": [
+        {
+          "title": "Ансамбль «Пташица» в Родине",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-su-3ed55073",
       "category": "events",
       "subcategory": "Стендап",
@@ -704,6 +704,23 @@
       "events": [
         {
           "title": "Открытый микрофон Открытый микрофон Открытый Микрофон Псков, Россия 10 дек 20:00 чт Blgkv Bar Билеты от 227 ₽",
+          "info": "Стендап-шоу в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-su-fe4644c0",
+      "category": "events",
+      "subcategory": "Стендап",
+      "name": "Сборный стендап Сборный стендап Стендап концерт Псков, Россия 19 дек 20:00 сб Blgkv Bar Билеты от 227 ₽",
+      "description": "Стендап-выступление в Пскове.",
+      "address": "Псков",
+      "rating": "",
+      "price": "По билетам",
+      "url": "https://gostandup.ru/pskov/events/stendap_koncert9876",
+      "events": [
+        {
+          "title": "Сборный стендап Сборный стендап Стендап концерт Псков, Россия 19 дек 20:00 сб Blgkv Bar Билеты от 227 ₽",
           "info": "Стендап-шоу в Пскове"
         }
       ]
