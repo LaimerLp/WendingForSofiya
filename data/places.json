@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "08.12.2026 20:51 МСК",
+  "updated_at": "09.12.2026 23:12 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,23 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-e33dc836",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Как гномик Солнышко искал",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/kak-gnomik-solnysko-iskal",
-      "events": [
-        {
-          "title": "Как гномик Солнышко искал",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-af52c3da",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -675,19 +658,19 @@
       ]
     },
     {
-      "id": "ev-su-3ed55073",
+      "id": "ev-ag-1cc271eb",
       "category": "events",
-      "subcategory": "Стендап",
-      "name": "Сборный стендап Сборный стендап Лучшие комики Пскова Псков, Россия 9 дек 20:00 ср Лаунж-бар «Инсайд» Билеты от 400 ₽",
-      "description": "Стендап-выступление в Пскове.",
-      "address": "Псков",
+      "subcategory": "Афиша Пскова",
+      "name": "Скворцы Степанова",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
       "rating": "",
-      "price": "По билетам",
-      "url": "https://gostandup.ru/pskov/events/koncert_pskovskogo_stendap_kluba/id128579",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/skvorcy-stepanova-2026",
       "events": [
         {
-          "title": "Сборный стендап Сборный стендап Лучшие комики Пскова Псков, Россия 9 дек 20:00 ср Лаунж-бар «Инсайд» Билеты от 400 ₽",
-          "info": "Стендап-шоу в Пскове"
+          "title": "Скворцы Степанова",
+          "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
     },
@@ -811,23 +794,6 @@
       ]
     },
     {
-      "id": "ev-mk-6abdd538",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Интерактивные экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
-      "events": [
-        {
-          "title": "Интерактивные экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
       "id": "ev-mk-6a009076",
       "category": "events",
       "subcategory": "Мастер-класс",
@@ -840,6 +806,23 @@
       "events": [
         {
           "title": "Экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-6abdd538",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Интерактивные экскурсии",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
+      "events": [
+        {
+          "title": "Интерактивные экскурсии",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
