@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "11.12.2026 01:08 МСК",
+  "updated_at": "12.12.2026 02:00 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,57 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-2033dcb1",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Истории о звездах",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/istorii-o-zvezdax",
-      "events": [
-        {
-          "title": "Истории о звездах",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-eb9b7930",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Ансамбль «Пташица» в Великих Луках",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/ansambl-ptashica-velikie-luki-2026",
-      "events": [
-        {
-          "title": "Ансамбль «Пташица» в Великих Луках",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-7a21f592",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Потомучто",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/potomucto-2026",
-      "events": [
-        {
-          "title": "Потомучто",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-e7652f50",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -670,6 +619,57 @@
       "events": [
         {
           "title": "Энциклопедия лисички Мии",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-92fd9b1b",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Сказка о храбром Муравьишке",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/skazka-o-xrabrom-muraviske",
+      "events": [
+        {
+          "title": "Сказка о храбром Муравьишке",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-fe07051b",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Космические приключения Муравьишки",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/kosmiceskie-prikliuceniia-muraviski",
+      "events": [
+        {
+          "title": "Космические приключения Муравьишки",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-f891f52b",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Александр Песков в Великих Луках",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/aleksandr-peskov-velikie-luki-2026-1",
+      "events": [
+        {
+          "title": "Александр Песков в Великих Луках",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
