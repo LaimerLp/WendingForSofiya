@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "12.12.2026 02:00 МСК",
+  "updated_at": "13.12.2026 00:45 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,74 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-e7652f50",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Дашины сказки о небе",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/dasiny-skazki-o-nebe",
-      "events": [
-        {
-          "title": "Дашины сказки о небе",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-cca5ccb8",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Маленький принц",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/malenkii-princ-1",
-      "events": [
-        {
-          "title": "Маленький принц",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-2e89de53",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Ансамбль «Пташица» в Родине",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/ansambl-ptashica-rodina-2026",
-      "events": [
-        {
-          "title": "Ансамбль «Пташица» в Родине",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-1cc271eb",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Скворцы Степанова",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/skvorcy-stepanova-2026",
-      "events": [
-        {
-          "title": "Скворцы Степанова",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-1c767227",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -670,6 +602,74 @@
       "events": [
         {
           "title": "Александр Песков в Великих Луках",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-b8d96bc2",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Спектакль «Амфитрион»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/spektakl-amfitrion-2026",
+      "events": [
+        {
+          "title": "Спектакль «Амфитрион»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-dfeb3f0e",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Проделки Луны",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/prodelki-luny",
+      "events": [
+        {
+          "title": "Проделки Луны",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-ff3fdb4d",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Прогулка с Орионычем",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/progulka-s-orionycem",
+      "events": [
+        {
+          "title": "Прогулка с Орионычем",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-815446c8",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Спектакль «Серёжа очень тупой»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/spektakl-seryozha-ochen-tupoj-2025",
+      "events": [
+        {
+          "title": "Спектакль «Серёжа очень тупой»",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
@@ -794,18 +794,18 @@
       ]
     },
     {
-      "id": "ev-mk-8227992f",
+      "id": "ev-mk-9dd0f217",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Спектакли",
+      "name": "Выставки",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
+      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
       "events": [
         {
-          "title": "Спектакли",
+          "title": "Выставки",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
