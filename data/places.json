@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "13.12.2026 00:45 МСК",
+  "updated_at": "14.12.2026 00:02 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,40 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-1c767227",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Ансамбль «Пташица» в Стругах Красных",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/ansambl-ptashica-strugi-krasnye-2026",
-      "events": [
-        {
-          "title": "Ансамбль «Пташица» в Стругах Красных",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-32dd8f82",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Спектакль «Взрослые игры» в Великих Луках",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/spektakl-vzroslye-igry-velikie-luki-2026",
-      "events": [
-        {
-          "title": "Спектакль «Взрослые игры» в Великих Луках",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-ba07707f",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -670,6 +636,40 @@
       "events": [
         {
           "title": "Спектакль «Серёжа очень тупой»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-bc745242",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Оркестр CAGMO. Симфония Майкла Джексона при свечах",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/cagmo-simfoniya-dzheksona-pri-svechah-2026",
+      "events": [
+        {
+          "title": "Оркестр CAGMO. Симфония Майкла Джексона при свечах",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-5d4c1a9f",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Шоу «Новогодний цирк»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/shou-novogodnij-cirk-2026",
+      "events": [
+        {
+          "title": "Шоу «Новогодний цирк»",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
