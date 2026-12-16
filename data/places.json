@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "15.12.2026 03:55 МСК",
+  "updated_at": "16.12.2026 05:00 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -794,18 +794,18 @@
       ]
     },
     {
-      "id": "ev-mk-9dd0f217",
+      "id": "ev-mk-8227992f",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Выставки",
+      "name": "Спектакли",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
+      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
       "events": [
         {
-          "title": "Выставки",
+          "title": "Спектакли",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
