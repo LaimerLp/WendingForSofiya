@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "16.12.2026 05:00 МСК",
+  "updated_at": "16.12.2026 19:50 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,23 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-ba07707f",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Энциклопедия лисички Мии",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/enciklopediia-lisicki-mii",
-      "events": [
-        {
-          "title": "Энциклопедия лисички Мии",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-92fd9b1b",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -675,6 +658,23 @@
       ]
     },
     {
+      "id": "ev-ag-e6ed322a",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Концерт «Гимн любви»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/koncert-gimn-lyubvi-2025",
+      "events": [
+        {
+          "title": "Концерт «Гимн любви»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-su-fe4644c0",
       "category": "events",
       "subcategory": "Стендап",
@@ -794,18 +794,18 @@
       ]
     },
     {
-      "id": "ev-mk-8227992f",
+      "id": "ev-mk-9dd0f217",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Спектакли",
+      "name": "Выставки",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
+      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
       "events": [
         {
-          "title": "Спектакли",
+          "title": "Выставки",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
