@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "17.12.2026 15:35 МСК",
+  "updated_at": "18.12.2026 15:11 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,23 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-92fd9b1b",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Сказка о храбром Муравьишке",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/skazka-o-xrabrom-muraviske",
-      "events": [
-        {
-          "title": "Сказка о храбром Муравьишке",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-fe07051b",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -675,6 +658,23 @@
       ]
     },
     {
+      "id": "ev-ag-d20e87ba",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Моноспектакль «Посвящается Я…»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/monospektakl-posvyashaetsya-ya-2024",
+      "events": [
+        {
+          "title": "Моноспектакль «Посвящается Я…»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-su-fe4644c0",
       "category": "events",
       "subcategory": "Стендап",
@@ -794,18 +794,18 @@
       ]
     },
     {
-      "id": "ev-mk-9dd0f217",
+      "id": "ev-mk-8227992f",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Выставки",
+      "name": "Спектакли",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
+      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
       "events": [
         {
-          "title": "Выставки",
+          "title": "Спектакли",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
