@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "20.12.2026 14:46 МСК",
+  "updated_at": "21.12.2026 17:33 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -641,6 +641,23 @@
       ]
     },
     {
+      "id": "ev-ag-04429658",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Воскресный караоке-вечер",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/voskresnyi-karaoke-vecer",
+      "events": [
+        {
+          "title": "Воскресный караоке-вечер",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-ag-498d3050",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -653,23 +670,6 @@
       "events": [
         {
           "title": "В поисках волшебной звезды",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-e248ad64",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Таинственные гости Ориона",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/tainstvennye-gosti-oriona",
-      "events": [
-        {
-          "title": "Таинственные гости Ориона",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "ev-mk-9dd0f217",
+      "id": "ev-mk-8227992f",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Выставки",
+      "name": "Спектакли",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
+      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
       "events": [
         {
-          "title": "Выставки",
+          "title": "Спектакли",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
