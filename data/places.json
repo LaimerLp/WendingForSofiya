@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "21.12.2026 17:33 МСК",
+  "updated_at": "22.12.2026 16:40 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -743,23 +743,6 @@
       ]
     },
     {
-      "id": "ev-mk-6abdd538",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Интерактивные экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
-      "events": [
-        {
-          "title": "Интерактивные экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
       "id": "ev-mk-6a009076",
       "category": "events",
       "subcategory": "Мастер-класс",
@@ -777,18 +760,35 @@
       ]
     },
     {
-      "id": "ev-mk-8227992f",
+      "id": "ev-mk-6abdd538",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Спектакли",
+      "name": "Интерактивные экскурсии",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
+      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
       "events": [
         {
-          "title": "Спектакли",
+          "title": "Интерактивные экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-9dd0f217",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Выставки",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
+      "events": [
+        {
+          "title": "Выставки",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
