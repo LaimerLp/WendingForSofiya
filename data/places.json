@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "23.12.2026 16:18 МСК",
+  "updated_at": "24.12.2026 16:28 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -488,18 +488,35 @@
       ]
     },
     {
-      "id": "ev-ag-fc4072fd",
+      "id": "ev-ag-20b1a0d4",
       "category": "events",
       "subcategory": "Афиша Пскова",
-      "name": "Новый год",
+      "name": "Стендап",
       "description": "Актуальное мероприятие из городской афиши Пскова.",
       "address": "Псков (площадка указана на странице события)",
       "rating": "",
       "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/new-year",
+      "url": "https://pskov.afishagoroda.ru/events/stand-up",
       "events": [
         {
-          "title": "Новый год",
+          "title": "Стендап",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-40199a05",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Моноспектакль «Говорит Москва»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/monospektakl-govorit-moskva-2025",
+      "events": [
+        {
+          "title": "Моноспектакль «Говорит Москва»",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
@@ -641,35 +658,18 @@
       ]
     },
     {
-      "id": "ev-ag-498d3050",
+      "id": "ev-ag-c3eedad2",
       "category": "events",
       "subcategory": "Афиша Пскова",
-      "name": "В поисках волшебной звезды",
+      "name": "Женская среда",
       "description": "Актуальное мероприятие из городской афиши Пскова.",
       "address": "Псков (площадка указана на странице события)",
       "rating": "",
       "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/v-poiskax-volsebnoi-zvezdy",
+      "url": "https://pskov.afishagoroda.ru/events/zenskaia-sreda",
       "events": [
         {
-          "title": "В поисках волшебной звезды",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-e248ad64",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Таинственные гости Ориона",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/tainstvennye-gosti-oriona",
-      "events": [
-        {
-          "title": "Таинственные гости Ориона",
+          "title": "Женская среда",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
