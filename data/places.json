@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "25.12.2026 16:17 МСК",
+  "updated_at": "26.12.2026 15:37 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,57 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-c13a58fb",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Слушай, Пой, Танцуй",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/slusai-poi-tancui",
-      "events": [
-        {
-          "title": "Слушай, Пой, Танцуй",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-c7a58a55",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Клубная вечеринка",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/klubnaia-vecerinka",
-      "events": [
-        {
-          "title": "Клубная вечеринка",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-5d4c1a9f",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Шоу «Новогодний цирк»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/shou-novogodnij-cirk-2026",
-      "events": [
-        {
-          "title": "Шоу «Новогодний цирк»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-e6ed322a",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -658,6 +607,23 @@
       ]
     },
     {
+      "id": "ev-ag-5eecdbf4",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Волшебные огни",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/volsebnye-ogni",
+      "events": [
+        {
+          "title": "Волшебные огни",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-ag-e248ad64",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -670,6 +636,40 @@
       "events": [
         {
           "title": "Таинственные гости Ориона",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-34ae7021",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Новогоднее путешествие",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/novogodnee-putesestvie",
+      "events": [
+        {
+          "title": "Новогоднее путешествие",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-8d67420d",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "БГА «Песняры»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/bga-pesniary-2027",
+      "events": [
+        {
+          "title": "БГА «Песняры»",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
