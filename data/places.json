@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "26.12.2026 15:37 МСК",
+  "updated_at": "27.12.2026 15:49 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,18 +505,18 @@
       ]
     },
     {
-      "id": "ev-ag-e6ed322a",
+      "id": "ev-ag-e6736247",
       "category": "events",
       "subcategory": "Афиша Пскова",
-      "name": "Концерт «Гимн любви»",
+      "name": "Шоу «Зеркальная елка»",
       "description": "Актуальное мероприятие из городской афиши Пскова.",
       "address": "Псков (площадка указана на странице события)",
       "rating": "",
       "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/koncert-gimn-lyubvi-2025",
+      "url": "https://pskov.afishagoroda.ru/events/shou-zerkalnaya-elka-2026",
       "events": [
         {
-          "title": "Концерт «Гимн любви»",
+          "title": "Шоу «Зеркальная елка»",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
@@ -624,6 +624,23 @@
       ]
     },
     {
+      "id": "ev-ag-f77caaf0",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Спектакль «Где-то на белом свете: Вторая серия»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/gde-to-na-belom-svete-vtoraia-seriia-2026",
+      "events": [
+        {
+          "title": "Спектакль «Где-то на белом свете: Вторая серия»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-ag-e248ad64",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -653,23 +670,6 @@
       "events": [
         {
           "title": "Новогоднее путешествие",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-8d67420d",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "БГА «Песняры»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/bga-pesniary-2027",
-      "events": [
-        {
-          "title": "БГА «Песняры»",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
@@ -726,23 +726,6 @@
       ]
     },
     {
-      "id": "ev-mk-6abdd538",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Интерактивные экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
-      "events": [
-        {
-          "title": "Интерактивные экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
       "id": "ev-mk-6a009076",
       "category": "events",
       "subcategory": "Мастер-класс",
@@ -755,6 +738,23 @@
       "events": [
         {
           "title": "Экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-6abdd538",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Интерактивные экскурсии",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
+      "events": [
+        {
+          "title": "Интерактивные экскурсии",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
