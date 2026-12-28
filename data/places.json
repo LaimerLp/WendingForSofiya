@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "27.12.2026 15:49 МСК",
+  "updated_at": "28.12.2026 18:50 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,69 +505,18 @@
       ]
     },
     {
-      "id": "ev-ag-e6736247",
+      "id": "ev-ag-66f7b778",
       "category": "events",
       "subcategory": "Афиша Пскова",
-      "name": "Шоу «Зеркальная елка»",
+      "name": "Пенный безлимит",
       "description": "Актуальное мероприятие из городской афиши Пскова.",
       "address": "Псков (площадка указана на странице события)",
       "rating": "",
       "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/shou-zerkalnaya-elka-2026",
+      "url": "https://pskov.afishagoroda.ru/events/pennyi-bezlimit",
       "events": [
         {
-          "title": "Шоу «Зеркальная елка»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-d20e87ba",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Моноспектакль «Посвящается Я…»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/monospektakl-posvyashaetsya-ya-2024",
-      "events": [
-        {
-          "title": "Моноспектакль «Посвящается Я…»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-860e9e6e",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Спектакль «Ревизор»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/spektakl-revizor-2025",
-      "events": [
-        {
-          "title": "Спектакль «Ревизор»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-04429658",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Воскресный караоке-вечер",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/voskresnyi-karaoke-vecer",
-      "events": [
-        {
-          "title": "Воскресный караоке-вечер",
+          "title": "Пенный безлимит",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
@@ -675,6 +624,57 @@
       ]
     },
     {
+      "id": "ev-ag-8d67420d",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "БГА «Песняры»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/bga-pesniary-2027",
+      "events": [
+        {
+          "title": "БГА «Песняры»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-762f1519",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Под небом Планетария",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/pod-nebom-planetariia",
+      "events": [
+        {
+          "title": "Под небом Планетария",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-93f0b9df",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Оркестр Поля Мориа: золотая коллекция из репертуара в Великих Луках",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/orkestr-moria-zolotaya-kollekciya-velikie-luki-2027",
+      "events": [
+        {
+          "title": "Оркестр Поля Мориа: золотая коллекция из репертуара в Великих Луках",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
       "id": "ev-su-70464c0d",
       "category": "events",
       "subcategory": "Стендап",
@@ -726,23 +726,6 @@
       ]
     },
     {
-      "id": "ev-mk-6a009076",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/ekskursii/?interval=future",
-      "events": [
-        {
-          "title": "Экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
       "id": "ev-mk-6abdd538",
       "category": "events",
       "subcategory": "Мастер-класс",
@@ -760,18 +743,35 @@
       ]
     },
     {
-      "id": "ev-mk-9dd0f217",
+      "id": "ev-mk-6a009076",
       "category": "events",
       "subcategory": "Мастер-класс",
-      "name": "Выставки",
+      "name": "Экскурсии",
       "description": "Мастер-класс или творческая встреча в Пскове.",
       "address": "Псков (Центр туризма и творческих индустрий)",
       "rating": "",
       "price": "По записи",
-      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
+      "url": "https://ticpskov.ru/events/ekskursii/?interval=future",
       "events": [
         {
-          "title": "Выставки",
+          "title": "Экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-8227992f",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Спектакли",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
+      "events": [
+        {
+          "title": "Спектакли",
           "info": "Творческий мастер-класс в Пскове"
         }
       ]
