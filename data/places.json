@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "29.12.2026 17:42 МСК",
+  "updated_at": "30.12.2026 16:50 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,23 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-66f7b778",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Пенный безлимит",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/pennyi-bezlimit",
-      "events": [
-        {
-          "title": "Пенный безлимит",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-c3eedad2",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -641,23 +624,6 @@
       ]
     },
     {
-      "id": "ev-ag-762f1519",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Под небом Планетария",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/pod-nebom-planetariia",
-      "events": [
-        {
-          "title": "Под небом Планетария",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-93f0b9df",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -675,104 +641,36 @@
       ]
     },
     {
-      "id": "ev-su-70464c0d",
+      "id": "ev-ag-2efbe01d",
       "category": "events",
-      "subcategory": "Стендап",
-      "name": "Архив событий",
-      "description": "Стендап-выступление в Пскове.",
-      "address": "Псков",
+      "subcategory": "Афиша Пскова",
+      "name": "Спектакль «Два капитана»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
       "rating": "",
-      "price": "По билетам",
-      "url": "https://gostandup.ru/pskov/events/history",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/spektakl-dva-kapitana-2026-1",
       "events": [
         {
-          "title": "Архив событий",
-          "info": "Стендап-шоу в Пскове"
+          "title": "Спектакль «Два капитана»",
+          "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
     },
     {
-      "id": "ev-mk-9a0de83e",
+      "id": "ev-ag-a18f3773",
       "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Мероприятия",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
+      "subcategory": "Афиша Пскова",
+      "name": "Новый год шагает по планете",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
       "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/novyi-god-sagaet-po-planete",
       "events": [
         {
-          "title": "Мероприятия",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
-      "id": "ev-mk-e5707924",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Мастер-классы",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/master-klass/?interval=future",
-      "events": [
-        {
-          "title": "Мастер-классы",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
-      "id": "ev-mk-6abdd538",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Интерактивные экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
-      "events": [
-        {
-          "title": "Интерактивные экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
-      "id": "ev-mk-6a009076",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Экскурсии",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/ekskursii/?interval=future",
-      "events": [
-        {
-          "title": "Экскурсии",
-          "info": "Творческий мастер-класс в Пскове"
-        }
-      ]
-    },
-    {
-      "id": "ev-mk-8227992f",
-      "category": "events",
-      "subcategory": "Мастер-класс",
-      "name": "Спектакли",
-      "description": "Мастер-класс или творческая встреча в Пскове.",
-      "address": "Псков (Центр туризма и творческих индустрий)",
-      "rating": "",
-      "price": "По записи",
-      "url": "https://ticpskov.ru/events/spektakli/?interval=future",
-      "events": [
-        {
-          "title": "Спектакли",
-          "info": "Творческий мастер-класс в Пскове"
+          "title": "Новый год шагает по планете",
+          "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
     }
