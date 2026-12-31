@@ -1,6 +1,6 @@
 {
   "city": "Псков",
-  "updated_at": "30.12.2026 16:50 МСК",
+  "updated_at": "31.12.2026 17:01 МСК",
   "items": [
     {
       "id": "food-helga",
@@ -505,23 +505,6 @@
       ]
     },
     {
-      "id": "ev-ag-c3eedad2",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Женская среда",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/zenskaia-sreda",
-      "events": [
-        {
-          "title": "Женская среда",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-498d3050",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -551,23 +534,6 @@
       "events": [
         {
           "title": "Волшебные огни",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
-      "id": "ev-ag-f77caaf0",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Спектакль «Где-то на белом свете: Вторая серия»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/gde-to-na-belom-svete-vtoraia-seriia-2026",
-      "events": [
-        {
-          "title": "Спектакль «Где-то на белом свете: Вторая серия»",
           "info": "Актуальное событие из городской афиши Пскова"
         }
       ]
@@ -641,23 +607,6 @@
       ]
     },
     {
-      "id": "ev-ag-2efbe01d",
-      "category": "events",
-      "subcategory": "Афиша Пскова",
-      "name": "Спектакль «Два капитана»",
-      "description": "Актуальное мероприятие из городской афиши Пскова.",
-      "address": "Псков (площадка указана на странице события)",
-      "rating": "",
-      "price": "Билеты на сайте",
-      "url": "https://pskov.afishagoroda.ru/events/spektakl-dva-kapitana-2026-1",
-      "events": [
-        {
-          "title": "Спектакль «Два капитана»",
-          "info": "Актуальное событие из городской афиши Пскова"
-        }
-      ]
-    },
-    {
       "id": "ev-ag-a18f3773",
       "category": "events",
       "subcategory": "Афиша Пскова",
@@ -671,6 +620,159 @@
         {
           "title": "Новый год шагает по планете",
           "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-ccdc3c50",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Ледовое шоу «Питер Пэн»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/ledovoe-shou-piter-pen-2027",
+      "events": [
+        {
+          "title": "Ледовое шоу «Питер Пэн»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-40199a05",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Моноспектакль «Говорит Москва»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/monospektakl-govorit-moskva-2025",
+      "events": [
+        {
+          "title": "Моноспектакль «Говорит Москва»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-ag-c2dfefe3",
+      "category": "events",
+      "subcategory": "Афиша Пскова",
+      "name": "Спектакль «Чудо в большом городе»",
+      "description": "Актуальное мероприятие из городской афиши Пскова.",
+      "address": "Псков (площадка указана на странице события)",
+      "rating": "",
+      "price": "Билеты на сайте",
+      "url": "https://pskov.afishagoroda.ru/events/spektakl-chudo-v-bolshom-gorode-2027",
+      "events": [
+        {
+          "title": "Спектакль «Чудо в большом городе»",
+          "info": "Актуальное событие из городской афиши Пскова"
+        }
+      ]
+    },
+    {
+      "id": "ev-su-70464c0d",
+      "category": "events",
+      "subcategory": "Стендап",
+      "name": "Архив событий",
+      "description": "Стендап-выступление в Пскове.",
+      "address": "Псков",
+      "rating": "",
+      "price": "По билетам",
+      "url": "https://gostandup.ru/pskov/events/history",
+      "events": [
+        {
+          "title": "Архив событий",
+          "info": "Стендап-шоу в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-9a0de83e",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Мероприятия",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/",
+      "events": [
+        {
+          "title": "Мероприятия",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-e5707924",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Мастер-классы",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/master-klass/?interval=future",
+      "events": [
+        {
+          "title": "Мастер-классы",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-6abdd538",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Интерактивные экскурсии",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/interaktiv/?interval=future",
+      "events": [
+        {
+          "title": "Интерактивные экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-6a009076",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Экскурсии",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/ekskursii/?interval=future",
+      "events": [
+        {
+          "title": "Экскурсии",
+          "info": "Творческий мастер-класс в Пскове"
+        }
+      ]
+    },
+    {
+      "id": "ev-mk-9dd0f217",
+      "category": "events",
+      "subcategory": "Мастер-класс",
+      "name": "Выставки",
+      "description": "Мастер-класс или творческая встреча в Пскове.",
+      "address": "Псков (Центр туризма и творческих индустрий)",
+      "rating": "",
+      "price": "По записи",
+      "url": "https://ticpskov.ru/events/vystavki/?interval=future",
+      "events": [
+        {
+          "title": "Выставки",
+          "info": "Творческий мастер-класс в Пскове"
         }
       ]
     }
